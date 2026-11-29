@@ -119,6 +119,16 @@ There are no automated tests. The shell was tested by hand against Bash, compari
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/bash.html)
 - [GNU Readline](https://tiswww.case.edu/php/chet/readline/rltop.html)
 
+**Book:** [*The Linux Programming Interface*](https://broman.dev/download/The%20Linux%20Programming%20Interface.pdf) by Michael Kerrisk. Chapters used for this project:
+
+| Topic | Chapters |
+|:------|:---------|
+| File I/O | 4 · The Universal I/O Model, 5 · Further Details (`dup2`) |
+| Processes | 24 · Process Creation, 25 · Process Termination, 26 · Monitoring Child Processes, 27 · Program Execution |
+| Signals | 20 · Fundamental Concepts, 21 · Signal Handlers |
+| Pipes | 44 · Pipes and FIFOs |
+| Terminal | 62 · Terminals (`termios`) |
+
 ## 11 / Contributors
 
 | Contributor | Contributions | GitHub |
